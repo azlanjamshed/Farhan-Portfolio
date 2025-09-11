@@ -24,7 +24,7 @@ const ProjectCard = ({
     // add more as needed
   };
   return (
-    <div className="flex flex-col justify-center  items-center  lg:flex-row bg-white dark:bg-gray-900 rounded-lg shadow-md overflow-hidden transition-all duration-300 max-w-5xl mx-auto my-6 p-5">
+    <div className="flex flex-col justify-center  items-center  lg:flex-row  dark:bg-gray-900 rounded-lg shadow-md overflow-hidden transition-all duration-300 max-w-5xl mx-auto my-6 p-5">
       {/* Project Image */}
       <div className="lg:w-1/2 w-full h-[400px] p-5  ">
         <img

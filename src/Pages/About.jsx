@@ -7,7 +7,7 @@ const About = () => {
           <h2 className="text-center text-4xl md:text-5xl font-semibold text-white mb-2">
             About Me
           </h2>
-          <span className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+          <span className="text-lg  dark:text-gray-400 max-w-2xl mx-auto">
             My Introduction
           </span>
         </div>
@@ -22,7 +22,7 @@ const About = () => {
             />
           </div>
           <div className="text-center lg:text-left">
-            <p className="text-gray-600 dark:text-gray-300 mb-8 leading-7 max-w-2xl mx-auto lg:mx-0">
+            <p className=" dark:text-gray-300 mb-8 leading-7 max-w-2xl mx-auto lg:mx-0">
               I am a Machine Learning Engineer with expertise in building models
               that enhance user engagement and improve productivity on web and
               mobile applications. I specialize in developing intelligent
